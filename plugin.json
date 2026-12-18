@@ -1,0 +1,17 @@
+{
+  "name": "agr-green-credit-sustainable-loan",
+  "displayName": "Chuẩn bị hồ sơ tiếp cận Tín dụng xanh và khoản vay liên kết bền vững",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-green-credit-sustainable-loan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ tiếp cận Tín dụng xanh và khoản vay liên kết bền vững - doanh nghiệp nông nghiệp và Hợp tác xã chuẩn bị hồ sơ kỹ thuật | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-green-credit-sustainable-loan cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-green-credit-sustainable-loan"
+  ]
+}
